@@ -151,7 +151,7 @@ contract tokenHandler is marketHandlerInterface, HandlerErrors {
 	/**
 	* @dev Deposit action
 	* @param unifiedTokenAmount The deposit amount
-	* @param flag Flag for the full calcuation mode
+	* @param flag Flag for the full calculation mode
 	* @return true (TODO: validate results)
 	*/
 	function deposit(uint256 unifiedTokenAmount, bool flag) external payable override returns (bool)
@@ -180,7 +180,7 @@ contract tokenHandler is marketHandlerInterface, HandlerErrors {
 	/**
 	* @dev Withdraw action
 	* @param unifiedTokenAmount The withdraw amount
-	* @param flag Flag for the full calcuation mode
+	* @param flag Flag for the full calculation mode
 	* @return true (TODO: validate results)
 	*/
 	function withdraw(uint256 unifiedTokenAmount, bool flag) external override returns (bool)
@@ -207,7 +207,7 @@ contract tokenHandler is marketHandlerInterface, HandlerErrors {
 	/**
 	* @dev Borrow action
 	* @param unifiedTokenAmount The borrow amount
-	* @param flag Flag for the full calcuation mode
+	* @param flag Flag for the full calculation mode
 	* @return true (TODO: validate results)
 	*/
 	function borrow(uint256 unifiedTokenAmount, bool flag) external override returns (bool)
@@ -234,7 +234,7 @@ contract tokenHandler is marketHandlerInterface, HandlerErrors {
 	/**
 	* @dev Repay action
 	* @param unifiedTokenAmount The repay amount
-	* @param flag Flag for the full calcuation mode
+	* @param flag Flag for the full calculation mode
 	* @return true (TODO: validate results)
 	*/
 	function repay(uint256 unifiedTokenAmount, bool flag) external payable override returns (bool)
