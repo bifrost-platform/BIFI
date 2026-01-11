@@ -175,7 +175,7 @@ contract tokenProxy is RequestProxyErrors {
 	/**
 	* @dev Forward the deposit request for deposit to the handler logic contract.
 	* @param unifiedTokenAmount The amount of coins to deposit
-	* @param flag Flag for the full calcuation mode
+	* @param flag Flag for the full calculation mode
 	* @return whether the deposit has been made successfully or not.
 	*/
 	function deposit(uint256 unifiedTokenAmount, bool flag) public payable returns (bool)
@@ -191,7 +191,7 @@ contract tokenProxy is RequestProxyErrors {
 	/**
 	* @dev Forward the withdraw request for withdraw to the handler logic contract.
 	* @param unifiedTokenAmount The amount of coins to withdraw
-	* @param flag Flag for the full calcuation mode
+	* @param flag Flag for the full calculation mode
 	* @return whether the withdraw has been made successfully or not.
 	*/
 	function withdraw(uint256 unifiedTokenAmount, bool flag) public returns (bool)
@@ -207,7 +207,7 @@ contract tokenProxy is RequestProxyErrors {
 	/**
 	* @dev Forward the borrow request for borrow to the handler logic contract.
 	* @param unifiedTokenAmount The amount of coins to borrow
-	* @param flag Flag for the full calcuation mode
+	* @param flag Flag for the full calculation mode
 	* @return whether the borrow has been made successfully or not.
 	*/
 	function borrow(uint256 unifiedTokenAmount, bool flag) public returns (bool)
@@ -223,7 +223,7 @@ contract tokenProxy is RequestProxyErrors {
 	/**
 	* @dev Forward the repay request for repay to the handler logic contract.
 	* @param unifiedTokenAmount The amount of coins to repay
-	* @param flag Flag for the full calcuation mode
+	* @param flag Flag for the full calculation mode
 	* @return whether the repay has been made successfully or not.
 	*/
 	function repay(uint256 unifiedTokenAmount, bool flag) public payable returns (bool)
